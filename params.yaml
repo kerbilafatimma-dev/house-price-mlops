@@ -5,7 +5,7 @@
 data:
   raw_path: data/raw/house_data.csv
   cleaned_path: data/processed/cleaned.csv
-  processed_path: data/processed/features.csv
+  features_path: data/processed/features.csv
   test_size: 0.2
   random_state: 42
 
@@ -29,6 +29,7 @@ train:
 
 model:
   # Where to save the trained model artifact
+  preprocessor_path: models/preprocessor.pkl
   artifact_path: models/model.pkl
   # MLflow experiment name
   experiment_name: house-price-prediction
