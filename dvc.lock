@@ -1,0 +1,23 @@
+schema: '2.0'
+stages:
+  process:
+    cmd: python src/data/process.py
+    deps:
+    - path: data/raw/housing.csv
+      hash: md5
+      md5: 0288a984dedad787670dc5084464c7f5
+      size: 27
+    - path: src/data/process.py
+      hash: md5
+      md5: ecc044e3be766dc555fac0cc6f288665
+      size: 6118
+    params:
+      params.yaml:
+        data.cleaned_path: data/processed/cleaned.csv
+        data.raw_path: data/raw/housing.csv
+        features.target: price
+    outs:
+    - path: data/processed/cleaned.csv
+      hash: md5
+      md5: 0288a984dedad787670dc5084464c7f5
+      size: 27
